@@ -32,7 +32,7 @@ pipenv run python manage.py load_single_audit_db --finding
 pipenv run python manage.py load_single_audit_db --findingtext
 ```
 
-These fixedwidth CSVs are of unreliable quality for importing. See [here](https://github.com/18F/FAC-Distiller/blob/master/distiller/data/etls/single_audit_db.py) for implementation.
+These fixedwidth CSVs are of unreliable quality for importing. See [here](https://github.com/18F/FAC-Distiller/tree/master/distiller/data) for implementation.
 
 1. Some tables have inconsistent numbers of columns per row in the same source file.
 1. The schema changed from year to year, and the "all years" download appears to mix different formatted rows into one file.
